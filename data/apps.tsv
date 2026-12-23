@@ -1,0 +1,47 @@
+# Windows app	verdict	what to use here	Flathub id or website
+# verdict: same, instead, web, later, no. Games: areweanticheatyet.com on 2026-12-23, Epic for Fortnite on 2026-12-02.
+Word | Microsoft Word	instead	LibreOffice Writer	org.libreoffice.LibreOffice
+Excel | Microsoft Excel	instead	LibreOffice Calc	org.libreoffice.LibreOffice
+PowerPoint | Microsoft PowerPoint	instead	LibreOffice Impress	org.libreoffice.LibreOffice
+Office | Microsoft 365 | Microsoft Office | Pack Office	instead	LibreOffice	org.libreoffice.LibreOffice
+Outlook	instead	Thunderbird	org.mozilla.Thunderbird
+Photoshop | Adobe Photoshop	instead	GIMP	org.gimp.GIMP
+Illustrator | Adobe Illustrator	instead	Inkscape	org.inkscape.Inkscape
+Premiere Pro | Adobe Premiere | CapCut | Clipchamp | Movie Maker	instead	Kdenlive	org.kde.kdenlive
+Paint | MS Paint | Microsoft Paint	instead	KolourPaint	org.kde.kolourpaint
+Edge | Microsoft Edge	instead	Vivaldi	com.vivaldi.Vivaldi
+Chrome | Google Chrome	same	Chrome	com.google.Chrome
+Discord	same	Discord	com.discordapp.Discord
+Minecraft	same	Minecraft	com.mojang.Minecraft
+OBS Studio	same	OBS Studio	com.obsproject.Studio
+Signal	same	Signal	org.signal.Signal
+Spotify	same	Spotify	com.spotify.Client
+Steam	same	Steam	com.valvesoftware.Steam
+Telegram	same	Telegram	org.telegram.desktop
+VLC	same	VLC	org.videolan.VLC
+Zoom	same	Zoom	us.zoom.Zoom
+Epic Games | Epic Games Launcher | GOG	same	Heroic	com.heroicgameslauncher.hgl
+Rocket League	same	Heroic	com.heroicgameslauncher.hgl
+Roblox	same	Sober	org.vinegarhq.Sober
+Deezer	web		https://www.deezer.com
+Disney+ | Disney Plus	web		https://www.disneyplus.com
+Instagram	web		https://www.instagram.com
+Microsoft Teams | Teams	web		https://teams.microsoft.com
+Netflix	web		https://www.netflix.com
+Prime Video | Amazon Prime	web		https://www.primevideo.com
+Snapchat	web		https://web.snapchat.com
+TikTok	web		https://www.tiktok.com
+Twitch	web		https://www.twitch.tv
+WhatsApp	web		https://web.whatsapp.com
+YouTube	web		https://www.youtube.com
+Fortnite	later		
+Apex Legends	no		
+Battlefield 6	no		
+Call of Duty | Warzone	no		
+Destiny 2	no		
+EA FC | EA Sports FC | FIFA	no		
+GTA Online	no		
+League of Legends | LoL	no		
+Rainbow Six Siege | R6	no		
+Rust	no		
+Valorant	no		

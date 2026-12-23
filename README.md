@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/DionysOS-EU/branding/main/icons/argo.svg" width="96" alt="">
+<img src="https://raw.githubusercontent.com/DionysOS-EU/branding/main/icons/argo.png" width="96" alt="">
 
 # Argo
 

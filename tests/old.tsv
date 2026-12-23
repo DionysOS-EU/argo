@@ -1,0 +1,19 @@
+# Invented scan of an older / incompatible PC (French) with BitLocker, ARM, and BIOS.
+pc	lang	fr-FR
+pc	windows	Microsoft Windows 10 Home (10.0.19045)
+pc	arch	ARM64
+pc	ram_mb	3072
+pc	cpu	Qualcomm Snapdragon 850
+pc	free_gb	18
+pc	disk_gb	128
+pc	firmware	bios
+pc	bitlocker	on
+pc	gpu	Qualcomm Adreno 630
+pc	battery	no
+app	Microsoft Office Famille et Étudiant 2021	Microsoft Corporation
+app	Épic Games Launcher	Epic Games, Inc.
+app	Telegram Desktop	Telegram FZ-LLC
+app	Deezer	Deezer SA
+app	League of Legends	Riot Games
+app	Microsoft Paint	Microsoft Corporation
+app	Tom & Jerry Viewer	Example Studio

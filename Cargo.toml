@@ -1,0 +1,12 @@
+[package]
+name = "argo"
+version = "0.1.0"
+edition = "2021"
+license = "EUPL-1.2"
+description = "Checks whether a Windows PC and its installed apps are ready for DionysOS."
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+panic = "abort"

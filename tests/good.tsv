@@ -1,0 +1,31 @@
+# Invented scan of a recent Windows 11 laptop (English).
+pc	lang	en-US
+pc	windows	Microsoft Windows 11 Home (10.0.26100)
+pc	arch	AMD64
+pc	ram_mb	16384
+pc	cpu	Intel Core i5-1340P
+pc	free_gb	180
+pc	disk_gb	512
+pc	firmware	uefi
+pc	bitlocker	off
+pc	wifi	Intel Wi-Fi 6E AX211 160MHz
+pc	gpu	Intel Iris Xe Graphics
+pc	battery	yes
+app	Google Chrome	Google LLC
+app	Discord	Discord Inc.
+app	Steam	Valve Corporation
+app	VLC media player 3.0.21	VideoLAN
+app	Roblox Player	Roblox Corporation
+app	Microsoft Word	Microsoft Corporation
+app	Adobe Photoshop 2024	Adobe Inc.
+app	Microsoft Edge	Microsoft Corporation
+app	Microsoft Edge WebView2 Runtime	Microsoft Corporation
+app	Paint	Microsoft Corporation
+app	Paint.NET	dotPDN LLC
+app	Microsoft Teams	Microsoft Corporation
+app	WhatsApp	WhatsApp Inc.
+app	Fortnite	Epic Games, Inc.
+app	Valorant	Riot Games
+app	EA Sports FC 25	Electronic Arts
+app	Mozilla Firefox 133.0 (x64 en-US)	Mozilla
+app	7-Zip 24.09 (x64)	Igor Pavlov
